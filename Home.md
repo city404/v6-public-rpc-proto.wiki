@@ -20,6 +20,9 @@
 
 ## 文档
 
+> 中文文档
+
+[zh-cn](https://github.com/city404/v6-public-rpc-proto/wiki)
 # 联系方式
 > 联系我们
 
